@@ -1,0 +1,6 @@
+{
+  "name": "PakWorld 3D",
+  "description": "Pakistan Open World 3D Game Builder, OBJ/GLB/GLTF Importer, AI Model Agent, and Live Map Editor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
